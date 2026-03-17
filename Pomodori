@@ -1,0 +1,68 @@
+index.html<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodori Freschi - Vendita Diretta</title>
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+header {
+  background: #e63946;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.container {
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+button {
+  background: #2a9d8f;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍅 Pomodori Freschi</h1>
+  <p>Vendita diretta dal produttore</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Pomodori San Marzano</h2>
+    <p>Freschi e naturali, coltivati senza trattamenti chimici.</p>
+    <p><strong>Prezzo: 2€ / kg</strong></p>
+    <a href="https://wa.me/39TUONUMERO">
+      <button>Ordina su WhatsApp</button>
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>Pomodori Ciliegino</h2>
+    <p>Dolci e perfetti per insalate.</p>
+    <p><strong>Prezzo: 3€ / kg</strong></p>
+    <a href="https://wa.me/39TUONUMERO">
+      <button>Ordina su WhatsApp</button>
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
